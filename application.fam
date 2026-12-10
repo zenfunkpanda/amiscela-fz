@@ -1,11 +1,13 @@
 App(
     appid="amiscela",
-    name="Amiscela",
+    name="aMiscela",
     apptype=FlipperAppType.EXTERNAL,
     entry_point="amiscela_app",
+    sources=["amiscela.c"],
     requires=["gui"],
     stack_size=1 * 1024,
-    fap_version="0.2",
-    fap_description="Applicazione di esempio Amiscela",
+    fap_version="0.3",
+    fap_description="Two-stroke premix oil calculator",
     fap_category="Tools",
+    fap_icon="icon.png",
 )
